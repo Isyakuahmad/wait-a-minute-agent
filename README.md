@@ -91,7 +91,7 @@ See .env.example. Never commit .env, Telegram tokens, n8n credentials, NEAR priv
 - Human approval is fingerprint-bound and consumed once. It does not execute a transfer.
 - The API returns APPROVED_PENDING_EXECUTION and execution_enabled=false; no funds are transferred.
 - Runtime trusted/blocked recipient sets remain in-memory configuration.
-- The trusted authorization creation method is an operator-side library interface, not yet a separately authenticated admin UI/CLI. Protect database access and the operator environment.
+- Trusted authorization management is available through a local operator CLI, not a web admin interface. Protect database access and the operator environment; only trusted operators should run the CLI.
 - NEAR MCP tools, wallet signing, on-chain execution and attack simulations are not implemented yet.
 
 Hackathon prototype only; not a production wallet security product.
